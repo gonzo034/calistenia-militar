@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0a0c09"/>
+  <rect x="0" y="490" width="512" height="22" fill="#c8b87a"/>
+  <text x="256" y="200" font-family="Impact,sans-serif" font-size="180" fill="#c8b87a" text-anchor="middle" letter-spacing="8">CAL</text>
+  <text x="256" y="360" font-family="Impact,sans-serif" font-size="140" fill="#8fbc5a" text-anchor="middle" letter-spacing="4">MILITAR</text>
+  <rect x="60" y="380" width="392" height="4" fill="#4a5240"/>
+</svg>
